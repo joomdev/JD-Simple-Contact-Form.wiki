@@ -21,6 +21,9 @@ It includes:
 * Ability to CC, BCC messages.
 * Ajax Submission.
 
+## Introductory Video
+[![Introductory Video](https://img.youtube.com/vi/c0EgfZxd5rM/0.jpg)](https://www.youtube.com/watch?v=c0EgfZxd5rM)
+
 ![Demo_Form](https://cdn.joomdev.com/documentation/jd-simple-contact-form/images/demo_form.png)
 
 
