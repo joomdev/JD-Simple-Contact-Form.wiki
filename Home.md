@@ -21,6 +21,26 @@ It includes:
 * Ability to CC, BCC messages.
 * Ajax Submission.
 
+## Installation
+Here are the steps to how to install JD Simple Contact form.
+
+Download the JD Simple Contact Form zip file package.
+You can download it from below links.
+
+**Official website**: https://www.joomdev.com/products/extensions/jd-simple-contact-form
+
+**GitHub**: https://github.com/joomdev/JD-Simple-Contact-Form/releases 
+
+Go to Extensions > Extension Manager > Upload Package File.
+
+![Installation](https://cdn.joomdev.com/documentation/jd-simple-contact-form/images/installation.png)
+
+You can now access JD Simple Contact Form in the module section.
+
+![Success Installation](https://cdn.joomdev.com/documentation/jd-simple-contact-form/images/success_installation.png)
+
+## Setup and Configuration
+
 ## Introductory Video
 [![Introductory Video](https://img.youtube.com/vi/c0EgfZxd5rM/0.jpg)](https://www.youtube.com/watch?v=c0EgfZxd5rM)
 
