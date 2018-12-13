@@ -80,8 +80,12 @@ Now,
 2. Search and find the reCaptcha plugin.
 3. Open reCaptcha plugin, insert the Site Key & Secret Key and save changes.
 
+![captcha-reCaptcha_plugin](https://cdn.joomdev.com/documentation/jd-simple-contact-form/images/captcha-reCaptcha_plugin.png)
+
 Go to User Option.
 In the field named "Default Captcha" choose "Captcha-ReCaptcha" and save the settings.
+
+![captcha-reCaptcha_user](https://cdn.joomdev.com/documentation/jd-simple-contact-form/images/captcha-reCaptcha_user.png)
 
 Now, Go to Simple Contact general settings options Enable Captcha and refresh your site to see changes.
 
@@ -89,11 +93,19 @@ Now, Go to Simple Contact general settings options Enable Captcha and refresh yo
   
 ## Form Layout
 
-The form layouts allow you to design forms and display exactly you map in the layout, you can use drag and drop for ordering the fields.
+The form layouts allow you to design forms and display exactly you map in the layout, you can use drag and drop for ordering the fields, each field requires a label and a field type.
+
+### General
+
+**Name:** The name of the form field needs to be unique for each form. It can contain only alphanumeric chars. The name field is only used for internal reference it will not be displayed in the frontend.
+**Type:** There are pre-defined field types which can be selected from drop-down option.
+**Label:**  Title/Name of the field, the label will render in the frontend describing the respective field.
+**Required**  Select to *Yes* to make the field as mandatory, user needs to answer the respective field before submission. If selected to *No* the field will be treated as optional.
+
 
 It has 9 different flexible field types-
 
-**Text:** Single-line input and accept any form of text.
+**Text:** Single-line input and accept any form of text. You can set Width 
 
 **Textarea:** Multi-line input and accept any form of text.
 
@@ -116,6 +128,17 @@ It has 9 different flexible field types-
 
 ## Email option
 
-You can customize mail Templates for mail that is to be sent as a result of a form submission.
+You can configure email options settings to customize mail Templates for mail that is to be sent as a result of a form submission. Custom made email templates are unique in design & customized to your requirement.
+
+Option | Description
+--------- | -----------
+From Email  |  Enter an email address from which the mail will be received, else email is sent through a server, receiving emails view server "From" addresses.
+From Name | Enter a name or title that will be recognizable in receiving email.
+Email Subject | Enter Subject of the Receiving email. You can use **{field:label}** & **{field:value}** to render dynamic values in the field.
+Email Address | Enter the email address to receive submissions. Use a comma to separate multiple emails.
+CC Email | Enter Email address whom you want to put in the CC section of the email. Use a comma to separate multiple emails.
+BCC Email| Enter Email address whom you want to put in the BCC section of the email. Use a comma to separate multiple emails.
+Email Templates | Select the email template, The default template will list all the fields in the order they exists in **{field:label}** & **{field:value}** format. Whereas in custom you can customize the formatting and text of emails.
+
 
 ![Email_options](https://cdn.joomdev.com/documentation/jd-simple-contact-form/images/email_options.png)
