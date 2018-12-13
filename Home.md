@@ -98,8 +98,11 @@ The form layouts allow you to design forms and display exactly you map in the la
 ### General
 
 **Name:** The name of the form field needs to be unique for each form. It can contain only alphanumeric chars. The name field is only used for internal reference it will not be displayed in the frontend.
+
 **Type:** There are pre-defined field types which can be selected from drop-down option.
+
 **Label:**  Title/Name of the field, the label will render in the frontend describing the respective field.
+
 **Required**  Select to *Yes* to make the field as mandatory, user needs to answer the respective field before submission. If selected to *No* the field will be treated as optional.
 
 
