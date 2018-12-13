@@ -103,7 +103,7 @@ The form layouts allow you to design forms and display exactly you map in the la
 
 **Label:**  Title/Name of the field, the label will render in the frontend describing the respective field.
 
-**Required**  Select to *Yes* to make the field as mandatory, user needs to answer the respective field before submission. If selected to *No* the field will be treated as optional.
+**Required:**  Select to *Yes* to make the field as mandatory, user needs to answer the respective field before submission.If selected to *No* the field will be treated as optional.
 
 
 It has 9 different flexible field types-
@@ -127,6 +127,9 @@ It has 9 different flexible field types-
 **URL field** single-line input and accept only URL.
 
 ![Form_Layout](https://cdn.joomdev.com/documentation/jd-simple-contact-form/images/form_layout.png)
+
+***
+![Form_layout](https://cdn.joomdev.com/documentation/jd-simple-contact-form/images/formlayout.gif)
 
 
 ## Email option
